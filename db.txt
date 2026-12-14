@@ -1035,9 +1035,13 @@ country IM: DFS-ETSI
 	(5945 - 6425 @ 320), (23), NO-OUTDOOR
 
 # Source:
-# https://dot.gov.in/spectrummanagement/delicensing-24-24835-ghz-band-gsr-45-e-5150-5350-ghz-gsr-46-e-and-5725-5875-ghz
-# https://dot.gov.in/spectrummanagement/license-exemption-5-ghz-gsr-1048e-dated-22102018
-country IN:
+# WPC Compendium of Subordinate Legislations (2.4 GHz, 5 GHz)
+# https://www.dot.gov.in/static/uploads/2025/07/84f33f09e137fa81930f44bcd5f2d238.pdf
+# G.S.R. 47(E) (Lower 6 GHz, Jan 2026)
+# https://www.dot.gov.in/static/uploads/2026/02/88f0ac8c74eb6f6907934d17d0015ab5.pdf
+# TEC MTCTE Annexures to Essential Requirements (TEC/TC/DD/TCP-222/2.26, Dec 2024)
+# https://www.tec.gov.in/pdf/ERs/downloadDocument_Annexures_to_ER-Dec2024.pdf
+country IN: DFS-ETSI
 	(2402 - 2482 @ 40), (30)
 	(5150 - 5250 @ 80), (30)
 	(5250 - 5350 @ 80), (24), DFS
