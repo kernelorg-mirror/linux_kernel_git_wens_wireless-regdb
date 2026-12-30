@@ -1043,8 +1043,8 @@ country IM: DFS-ETSI
 # https://www.tec.gov.in/pdf/ERs/downloadDocument_Annexures_to_ER-Dec2024.pdf
 country IN: DFS-ETSI
 	(2402 - 2482 @ 40), (30)
-	(5150 - 5250 @ 80), (30)
-	(5250 - 5350 @ 80), (24), DFS
+	(5150 - 5250 @ 80), (30), AUTO-BW
+	(5250 - 5350 @ 80), (24), DFS, AUTO-BW
 	(5470 - 5725 @ 160), (24), DFS
 	(5725 - 5875 @ 80), (30)
 	(5925 - 6425 @ 320), (24), NO-OUTDOOR
